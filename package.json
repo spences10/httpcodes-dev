@@ -27,7 +27,7 @@
 		"og": "node scripts/generate-og.ts"
 	},
 	"devDependencies": {
-		"@fontsource-variable/archivo": "^5.3.0",
+		"@fontsource-variable/archivo": "^6.0.0",
 		"@playwright/test": "1.66.1",
 		"@sveltejs/adapter-cloudflare": "^8.0.0",
 		"@sveltejs/kit": "3.5.3",
