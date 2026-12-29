@@ -29,15 +29,17 @@
 			>
 				<span
 					class="text-5xl font-black [font-stretch:125%] sm:text-7xl"
-					>{status_class.label}</span
 				>
+					{status_class.label}
+				</span>
 				<span
 					class="w-full text-3xl font-black [font-stretch:125%] sm:w-auto sm:text-6xl"
-					>{status_class.blunt}</span
 				>
-				<span class="ml-auto text-lg font-bold"
-					>{status_class.name}</span
-				>
+					{status_class.blunt}
+				</span>
+				<span class="ml-auto text-lg font-bold">
+					{status_class.name}
+				</span>
 			</a>
 		</li>
 	{/each}
@@ -101,13 +103,14 @@
 						<span class="flex items-baseline gap-3">
 							<span
 								class="text-5xl leading-none font-black [font-stretch:125%]"
-								>{item.code}</span
 							>
+								{item.code}
+							</span>
 							<span class="font-bold">{item.message}</span>
 						</span>
-						<span class="mt-3 text-xl leading-snug font-extrabold"
-							>{item.blunt}</span
-						>
+						<span class="mt-3 text-xl leading-snug font-extrabold">
+							{item.blunt}
+						</span>
 					</a>
 				</li>
 			{/each}

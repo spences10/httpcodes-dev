@@ -33,6 +33,6 @@
 >
 	{@render children(copied)}
 </button>
-<span class="sr-only" aria-live="polite"
-	>{copied ? 'Copied' : ''}</span
->
+<span class="sr-only" aria-live="polite">
+	{copied ? 'Copied' : ''}
+</span>

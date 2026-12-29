@@ -56,8 +56,9 @@
 					Search
 					<kbd
 						class="bg-black px-1.5 py-0.5 font-sans text-sm text-white"
-						>Ctrl K</kbd
 					>
+						Ctrl K
+					</kbd>
 				</button>
 				<a
 					href="/which"
@@ -78,17 +79,23 @@
 			Proper meanings paraphrased from
 			<a
 				class="underline decoration-2 underline-offset-4"
-				href={MDN_URL}>MDN</a
+				href={MDN_URL}
 			>
+				MDN
+			</a>
 			and
 			<a
 				class="underline decoration-2 underline-offset-4"
-				href="https://httpwg.org/specs/rfc9110.html">RFC 9110</a
-			>. The swearing is ours.
+				href="https://httpwg.org/specs/rfc9110.html"
+			>
+				RFC 9110
+			</a>. The swearing is ours.
 			<a
 				class="underline decoration-2 underline-offset-4"
-				href={REPO_URL}>Source on GitHub</a
-			>.
+				href={REPO_URL}
+			>
+				Source on GitHub
+			</a>.
 		</p>
 	</footer>
 </div>

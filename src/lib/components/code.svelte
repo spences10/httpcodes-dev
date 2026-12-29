@@ -29,11 +29,12 @@
 		<h1 class="flex flex-wrap items-baseline gap-x-6">
 			<span
 				class="text-[clamp(5rem,22vw,14rem)] leading-[0.8] font-black [font-stretch:125%]"
-				>{item.code}</span
 			>
-			<span class="text-2xl font-black sm:text-4xl"
-				>{item.message}</span
-			>
+				{item.code}
+			</span>
+			<span class="text-2xl font-black sm:text-4xl">
+				{item.message}
+			</span>
 		</h1>
 		<p
 			class="mt-6 max-w-4xl text-4xl leading-[0.95] font-black [font-stretch:125%] sm:text-6xl"
@@ -76,9 +77,9 @@
 					<dt class="font-black">Notes</dt>
 					<dd class="flex flex-wrap gap-2">
 						{#each item.tags as tag (tag)}
-							<span class="border-2 border-black px-2 font-bold"
-								>{tag}</span
-							>
+							<span class="border-2 border-black px-2 font-bold">
+								{tag}
+							</span>
 						{/each}
 					</dd>
 				{/if}
@@ -97,8 +98,9 @@
 				client at it and see what it does.
 			</p>
 			<div class="mt-4 border-4 border-black bg-black p-4 text-white">
-				<code class="block font-mono text-base break-all">{curl}</code
-				>
+				<code class="block font-mono text-base break-all">
+					{curl}
+				</code>
 			</div>
 			<CopyButton
 				text={curl}
@@ -131,16 +133,18 @@
 										class="{class_bg[
 											other.class
 										]} border-4 border-black px-2 text-xl font-black"
-										>{code}</span
 									>
+										{code}
+									</span>
 								{:else}
 									<a
 										href="/{code}"
 										class="{class_bg[
 											other.class
 										]} border-4 border-black px-2 text-xl font-black {press} {focus_ring}"
-										>{code} {other.message}</a
 									>
+										{code} {other.message}
+									</a>
 								{/if}
 							{/each}
 						</p>

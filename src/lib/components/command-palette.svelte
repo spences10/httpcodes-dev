@@ -188,15 +188,17 @@
 							{#if entry.code}
 								<span
 									class="w-24 shrink-0 text-3xl leading-none font-black font-stretch-125%"
-									>{entry.code}</span
 								>
+									{entry.code}
+								</span>
 							{/if}
 							<span class="min-w-0">
 								<span class="block font-bold">{entry.title}</span>
 								<span
 									class="block text-lg leading-snug font-extrabold"
-									>{entry.note}</span
 								>
+									{entry.note}
+								</span>
 							</span>
 						</a>
 					</li>

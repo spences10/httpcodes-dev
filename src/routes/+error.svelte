@@ -17,8 +17,9 @@
 	<h1 class="flex flex-wrap items-baseline gap-x-6">
 		<span
 			class="text-[clamp(5rem,22vw,14rem)] leading-[0.8] font-black [font-stretch:125%]"
-			>{page.status}</span
 		>
+			{page.status}
+		</span>
 		<span class="text-2xl font-black sm:text-4xl">{message}</span>
 	</h1>
 	<p

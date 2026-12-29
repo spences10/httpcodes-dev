@@ -41,8 +41,9 @@
 			<p class="mt-2 flex flex-wrap items-baseline gap-x-5">
 				<span
 					class="text-8xl leading-[0.85] font-black [font-stretch:125%]"
-					>{item.code}</span
 				>
+					{item.code}
+				</span>
 				<span class="text-2xl font-black">{item.message}</span>
 			</p>
 			<p
