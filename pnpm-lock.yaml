@@ -191,7 +191,7 @@ importers:
     devDependencies:
       '@fontsource-variable/archivo':
         specifier: ^6.0.0
-        version: 6.0.1
+        version: 6.0.2
       '@playwright/test':
         specifier: 1.66.1
         version: 1.66.1
@@ -537,8 +537,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fontsource-variable/archivo@6.0.1':
-    resolution: {integrity: sha512-e28Wt+ngitAEXLJ71rhouPdTuZx9NPD7rN8jOwEk4Y5ptb7dkXnnK6jsU3tGoN8HcGiFSBiSwPtW4UL7CQHyXw==}
+  '@fontsource-variable/archivo@6.0.2':
+    resolution: {integrity: sha512-9ymd9HLT2cNlayqv0/VfrdcAm943BlGDPW+q3HAcTBGJBHjN0GckrPo26cmkagYN80E7ltbel0FI0KQsQaoUpA==}
 
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
@@ -2501,7 +2501,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@fontsource-variable/archivo@6.0.1': {}
+  '@fontsource-variable/archivo@6.0.2': {}
 
   '@img/colour@1.1.0': {}
 
